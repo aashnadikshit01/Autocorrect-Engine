@@ -1,4 +1,4 @@
-Autocorrect Engine
+# Autocorrect Engine
 
 Autocorrect system in Python using BK-tree for fast fuzzy matching, corpus frequency for ranking, deployed via CLI and FastAPI for real-time NLP correction.
 
