@@ -1,0 +1,13 @@
+wordfreq
+pybktree
+rapidfuzz
+metaphone
+click
+fastapi
+uvicorn
+pydantic
+
+[dev]
+pytest
+black
+mypy

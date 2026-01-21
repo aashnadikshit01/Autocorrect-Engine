@@ -1,0 +1,2 @@
+[console_scripts]
+autocorrect = autocorrect_cli:cli

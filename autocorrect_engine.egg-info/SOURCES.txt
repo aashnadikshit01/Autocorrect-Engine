@@ -1,0 +1,7 @@
+pyproject.toml
+autocorrect_engine.egg-info/PKG-INFO
+autocorrect_engine.egg-info/SOURCES.txt
+autocorrect_engine.egg-info/dependency_links.txt
+autocorrect_engine.egg-info/entry_points.txt
+autocorrect_engine.egg-info/requires.txt
+autocorrect_engine.egg-info/top_level.txt
