@@ -1,9 +1,10 @@
-# Autocorrect-Engine
+Autocorrect Engine
 
-A high-performance autocorrect system using Levenshtein distance, frequency-weighted ranking, and phonetic filtering.
+Autocorrect system in Python using BK-tree for fast fuzzy matching, corpus frequency for ranking, deployed via CLI and FastAPI for real-time NLP correction.
 
-**Features**
+## Features
+
 - 500k-word frequency-ranked corpus using `wordfreq`
 - BK-tree optimization for efficient fuzzy string matching
-- Phonetic filtering with Double Metaphone algorithm
+- Phonetic filtering 
 - CLI and REST API interfaces
